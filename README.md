@@ -1,3 +1,3 @@
-# goit-js-hw-06
+# goit-js-hw-07
 
-my-js-homework-06
+my-js-homework-07
