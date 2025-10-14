@@ -36,13 +36,15 @@ body {
   width: 392px;
   background: #f6f6fe;
 }
-ul:not(#categories) {
+ul:not(#categories):not(.gallery) {
   display: flex;
   align-items: flex-start;
   justify-content: flex-start;
   flex-direction: column;
   gap: 8px;
   width: 360px;
+  margin: 0;
+  padding: 0;
 }
 h2 {
   font-family: 'Montserrat', sans-serif;
@@ -53,7 +55,7 @@ h2 {
   color: #2e2f42;
   margin: 0;
 }
-li:not(.item) {
+#categories li:not(.item) {
   border: 1px solid #808080;
   border-radius: 4px;
   width: 360px;
@@ -69,8 +71,6 @@ li:not(.item) {
 }
 ul {
   list-style-type: none;
-  margin: 0;
-  padding: 0;
 }
 /* task-2 */
 .gallery {
